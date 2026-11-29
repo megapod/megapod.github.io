@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Rebound 3D</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:32px auto;padding:0 16px;line-height:1.55;color:#1c2330}h1{font-size:1.6rem}a{color:#1a56c4}</style></head><body>
+<p><img src="../../img/rebound3d_icon.png" alt="Rebound 3D" width="128" height="128" style="border-radius:24px"></p>
+<h1>Rebound 3D</h1>
+<p>A friend invites you to a game of street basketball. Opening Google Play...</p>
+<p><a id="go" href="https://play.google.com/store/apps/details?id=com.terravectors.rebound3d">Get Rebound 3D on Google Play</a></p>
+<script>
+// R3-82 (R3-3): the invite id from ?i= (8 hex, nothing else) goes to Google Play as the install referrer; anything else = the plain store page.
+// No external scripts, no cookies, no storage, nothing sent anywhere but the redirect.
+(function () {
+  var store = "https://play.google.com/store/apps/details?id=com.terravectors.rebound3d";
+  var m = /(?:^|[?&])i=([0-9a-fA-F]{8})(?:&|$)/.exec(location.search);
+  var url = m ? store + "&referrer=" + encodeURIComponent("utm_source=invite&utm_content=" + m[1].toLowerCase()) : store;
+  document.getElementById("go").href = url;
+  location.replace(url);
+})();
+</script>
+</body></html>
