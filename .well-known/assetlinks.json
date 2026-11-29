@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.terravectors.rebound3d",
       "sha256_cert_fingerprints": [
-        "7A:1E:6C:2D:DC:E2:A3:B0:0F:D1:24:04:BB:65:98:AB:36:D6:1C:C4:8E:3E:37:A0:1C:7C:BA:D6:D9:50:36:88"
+        "7A:1E:6C:2D:DC:E2:A3:B0:0F:D1:24:04:BB:65:98:AB:36:D6:1C:C4:8E:3E:37:A0:1C:7C:BA:D6:D9:50:36:88",
+        "EF:83:C1:80:33:09:FE:BD:2C:A9:8A:4E:43:75:06:02:E1:E0:C1:01:EB:54:58:69:28:E4:6C:CA:9E:6D:C5:98"
       ]
     }
   }
