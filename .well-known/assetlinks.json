@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.terravectors.rebound3d",
+      "sha256_cert_fingerprints": [
+        "7A:1E:6C:2D:DC:E2:A3:B0:0F:D1:24:04:BB:65:98:AB:36:D6:1C:C4:8E:3E:37:A0:1C:7C:BA:D6:D9:50:36:88"
+      ]
+    }
+  }
+]
